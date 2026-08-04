@@ -1,0 +1,32 @@
+window {
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 28px;
+    border: none;
+}
+
+#box {
+    padding: 2px 8px;
+}
+
+button,
+image {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+button {
+    padding: 2px;
+    margin: 0 6px;
+    border-radius: 16px;
+    transition: all 200ms ease;
+}
+
+button:hover {
+    background: rgba(0, 0, 0, 0.08);
+}
+
+#active {
+    background: rgba(255, 145, 0, 0.18);
+    border-radius: 16px;
+}
