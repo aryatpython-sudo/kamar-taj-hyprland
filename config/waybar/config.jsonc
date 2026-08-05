@@ -1,0 +1,66 @@
+{
+    "layer": "top",
+    "position": "top",
+
+    "height": 32,
+
+    "margin-top": 0,
+    "margin-left": 0,
+    "margin-right": 0,
+
+    "modules-left": [
+        "hyprland/workspaces",
+        "hyprland/taskbar"
+    ],
+
+    "modules-center": [
+        "clock"
+    ],
+
+    "modules-right": [
+        "network",
+        "pulseaudio",
+        "battery"
+    ],
+
+
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+            "active": "●",
+            "default": "○"
+        }
+    },
+
+
+    "hyprland/taskbar": {
+        "format": "{icon}",
+        "icon-size": 16,
+        "tooltip-format": "{title}"
+    },
+
+
+    "clock": {
+        "format": "TIME {:%H:%M}",
+        "tooltip": false
+    },
+
+
+    "network": {
+        "format-wifi": "{essid}",
+        "format-ethernet": "LAN",
+        "format-disconnected": "OFFLINE",
+        "tooltip": true
+    },
+
+
+    "pulseaudio": {
+        "format": "{volume}%"
+    },
+
+
+    "battery": {
+        "format": "BAT {capacity}%",
+        "format-charging": "CHARGING {capacity}%"
+    }
+}

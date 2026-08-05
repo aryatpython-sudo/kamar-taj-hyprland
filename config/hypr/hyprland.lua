@@ -56,7 +56,7 @@ local menu        = "hyprlauncher"
 -- end)
 
 hl.on("hyprland.start", function()
-    hl.exec_cmd("nwg-dock-hyprland -i 26 -f &")
+    hl.exec_cmd("nwg-dock-hyprland -i 26 -f -mb 10 &")
 end)
 
 

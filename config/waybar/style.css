@@ -1,0 +1,71 @@
+* {
+    border: none;
+    border-radius: 20px;
+    font-family: "JetBrainsMono Nerd Font", "JetBrains Mono";
+    font-size: 14px;
+}
+window#waybar {
+    background: #050505;
+    color: white;
+    border-radius: 0px;
+    border-bottom: 3px solid #ff8c00;
+    margin: 12px;
+    padding: 6px 12px;
+}
+
+#battery {
+    color: white;
+    padding: 0 12px;
+}
+
+
+/* Charging */
+#battery.charging {
+    color: #ff8c00;
+}
+
+
+/* Full */
+#battery.full {
+    color: #00ff88;
+}
+
+
+/* Warning */
+#battery.warning {
+    color: #ffaa00;
+}
+
+
+/* Critical */
+#battery.critical {
+    color: #ff3333;
+}
+
+#pulseaudio {
+    background-image: url("/home/drstrange/Projects/kamar-taj-hyprland/assets/icons/volume.jpg");
+
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: 18px;
+
+    padding-left: 22px;
+    padding-right: 5px;
+}
+
+#network,
+#battery {
+    padding-left: 14px;
+    padding-right: 14px;
+}
+
+#network {
+    background-image: url("/home/drstrange/Projects/kamar-taj-hyprland/assets/icons/wifi.jpg");
+
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: 18px;
+
+    padding-left: 24px;
+    padding-right: 14px;
+}
