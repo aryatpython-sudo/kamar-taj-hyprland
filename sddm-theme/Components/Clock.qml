@@ -41,6 +41,7 @@ Column {
     Label {
         id: dateLabel
 
+        visible: false
         anchors.horizontalCenter: parent.horizontalCenter
 
         color: config.DateTextColor
