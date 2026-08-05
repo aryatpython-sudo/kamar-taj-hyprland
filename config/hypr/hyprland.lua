@@ -56,6 +56,7 @@ local menu        = "hyprlauncher"
 -- end)
 
 hl.on("hyprland.start", function()
+    hl.exec_cmd("notify-send 'Hypr' 'Startup callback executed'")
     hl.exec_cmd("awww-daemon &")
     hl.exec_cmd("waybar &")
     hl.exec_cmd("nwg-dock-hyprland -i 26 -f &")
@@ -173,15 +174,15 @@ hl.animation({ leaf = "workspacesIn",  enabled = true,  speed = 1.21, bezier = "
 hl.animation({ leaf = "workspacesOut", enabled = true,  speed = 1.94, bezier = "almostLinear", style = "fade" })
 hl.animation({ leaf = "zoomFactor",    enabled = true,  speed = 7,    bezier = "quick" })
 
-hl.set("decoration:rounding", "12")
+-- hl.set("decoration:rounding", "12")
+-- 
+-- hl.set("general:layout", "dwindle")
+-- 
+-- hl.set("decoration:active_opacity", "1.0")
+-- hl.set("decoration:inactive_opacity", "0.95")
+-- hl.set("misc:disable_hyprland_logo", "true")
 
-hl.set("general:layout", "dwindle")
-
-hl.set("decoration:active_opacity", "1.0")
-hl.set("decoration:inactive_opacity", "0.95")
-hl.set("misc:disable_hyprland_logo", "true")
-
-hl.bind(mainMod .. " + N", hl.dsp.window.move({ workspace = "special:magic" }))
+-- hl.bind(mainMod .. " + N", hl.dsp.window.move({ workspace = "special:magic" }))
 -- Ref https://wiki.hypr.land/Configuring/Basics/Workspace-Rules/
 -- "Smart gaps" / "No gaps when only"
 -- uncomment all if you wish to use that.
