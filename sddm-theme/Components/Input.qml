@@ -244,7 +244,7 @@ Column {
 
             anchors.centerIn: parent
             height: root.font.pointSize * 3
-            width: parent.width
+            width: parent.width * 0.75
             horizontalAlignment: TextInput.AlignHCenter
             z: 1
 
@@ -263,7 +263,7 @@ Column {
             }
 
             background: Rectangle {
-                color: config.LoginFieldBackgroundColor
+                color: "#99FFFFFF"
                 opacity: 0.2
                 border.color: "transparent"
                 border.width: parent.activeFocus ? 2 : 1
@@ -375,7 +375,7 @@ Column {
             id: password
 
             height: root.font.pointSize * 3
-            width: parent.width
+            width: parent.width * 0.75
             anchors.centerIn: parent
             horizontalAlignment: TextInput.AlignHCenter
 
@@ -391,7 +391,7 @@ Column {
             selectByMouse: true
 
             background: Rectangle {
-                color: config.PasswordFieldBackgroundColor
+                color: "#99FFFFFF"
                 opacity: 0.2
                 border.color: "transparent"
                 border.width: parent.activeFocus ? 2 : 1
@@ -463,7 +463,7 @@ Column {
             background: Rectangle {
                 id: buttonBackground
 
-                color: config.LoginButtonBackgroundColor
+                color: "#8B3A3A"
                 opacity: 0.2
                 radius: config.RoundCorners || 0
             }

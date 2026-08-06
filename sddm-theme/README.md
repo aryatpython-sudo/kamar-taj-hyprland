@@ -6,7 +6,7 @@
 
 [sddm-astronaut-theme](https://github.com/Keyitdev/sddm-astronaut-theme) is a series of themes for the [SDDM](https://github.com/sddm/sddm/) display manager made by **[Keyitdev](https://github.com/Keyitdev)**.
 
-It's written using the latest version of Qt, which is **Qt6**. Its key features include **virtual keyboard support** and an **installation script**. This theme also support **animated wallpapers**. You can easily change its appearance by choosing another of the ten pre-made themes or creating your own. Each of these themes was created by modifying just one file - **[config](./Themes/astronaut.conf)**.
+It's written using the latest version of Qt, which is **Qt6**. Its key features include **virtual keyboard support** and an **installation script**. This theme also support **animated wallpapers**. You can easily change its appearance by choosing another of the ten pre-made themes or creating your own. Each of these themes was created by modifying just one file - **[config](./Themes/kamar-taj.conf)**.
 
 All themes were created for 1080p. However, they should work well in other resolutions.
 
@@ -136,7 +136,7 @@ You can select theme by editing [metadata](./metadata.desktop) (`/usr/share/sddm
 
 Just edit this line:
 ```
-ConfigFile=Themes/astronaut.conf
+ConfigFile=Themes/kamar-taj.conf
 ```
 All available configs are in [Themes](./Themes/) directory.
 

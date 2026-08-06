@@ -19,7 +19,7 @@ ColumnLayout {
 
         Layout.alignment: Qt.AlignHCenter | Qt.AlignBottom
         // important
-        Layout.preferredHeight: root.height / 3
+        Layout.preferredHeight: root.height / 4.5
         Layout.leftMargin: p != "0" ? a == "left" ? -p : a == "right" ? p : 0 : 0
     }
 
@@ -27,7 +27,7 @@ ColumnLayout {
         id: input
 
         Layout.alignment: Qt.AlignVCenter
-        Layout.preferredHeight: root.height / 10
+        Layout.preferredHeight: root.height / 8
         Layout.leftMargin: p != "0" ? a == "left" ? -p : a == "right" ? p : 0 : 0
         Layout.topMargin:  0
     }
@@ -36,8 +36,8 @@ ColumnLayout {
         id: systemButtons
 
         Layout.alignment: Qt.AlignHCenter | Qt.AlignBottom
-        Layout.preferredHeight: root.height / 5
-        Layout.maximumHeight: root.height / 5
+        Layout.preferredHeight: root.height / 8
+        Layout.maximumHeight: root.height / 8
         Layout.leftMargin: p != "0" ? a == "left" ? -p : a == "right" ? p : 0 : 0
 
         exposedSession: input.exposeSession
@@ -47,8 +47,8 @@ ColumnLayout {
         id: sessionSelect
 
         Layout.alignment: Qt.AlignHCenter | Qt.AlignBottom
-        Layout.preferredHeight: root.height / 54
-        Layout.maximumHeight: root.height / 54
+        Layout.preferredHeight: root.height / 40
+        Layout.maximumHeight: root.height / 40
         Layout.leftMargin: p != "0" ? a == "left" ? -p : a == "right" ? p : 0 : 0
     }
 

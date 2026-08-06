@@ -17,10 +17,26 @@ Column {
 
         anchors.horizontalCenter: parent.horizontalCenter
 
-        font.pointSize: root.font.pointSize * 3
-        color: config.HeaderTextColor
+        font.pointSize: root.font.pointSize * 2.2
+        font.bold: true
+        color: "#FFFFFF"
+        style: Text.Outline
+        styleColor: "#AAAAAA"
         renderType: Text.QtRendering
-        text: config.HeaderText
+        text: "KAMAR TAJ"
+    }
+
+    Label {
+        id: subtitleLabel
+
+        anchors.horizontalCenter: parent.horizontalCenter
+
+        font.pointSize: root.font.pointSize * 1
+        font.bold: true
+        color: "#8B0000"
+        renderType: Text.QtRendering
+
+        text: "Master of the Mystic Arts"
     }
 
     Label {
@@ -28,8 +44,8 @@ Column {
 
         anchors.horizontalCenter: parent.horizontalCenter
 
-        font.pointSize: root.font.pointSize * 9
-        font.bold: true
+        font.pointSize: root.font.pointSize * 4
+        font.bold: false
         color: config.TimeTextColor
         renderType: Text.QtRendering
 

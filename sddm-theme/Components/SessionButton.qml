@@ -63,12 +63,9 @@ Item {
         contentItem: Text {
             id: displayedItem
 
-            verticalAlignment: Text.AlignVCenter
+            visible: false
 
             text: (config.TranslateSessionSelection || "Session") + " (" + selectSession.currentText + ")"
-            color: config.SessionButtonTextColor
-            font.pointSize: root.font.pointSize * 0.8
-            font.family: root.font.family
 
             Keys.onReleased: parent.popup.open()
         }
