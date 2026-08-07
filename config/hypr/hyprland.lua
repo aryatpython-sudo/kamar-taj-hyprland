@@ -59,7 +59,8 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("notify-send 'Hypr' 'Startup callback executed'")
     hl.exec_cmd("awww-daemon &")
     hl.exec_cmd("waybar &")
-    hl.exec_cmd("nwg-dock-hyprland -i 26 -f &")
+    hl.exec_cmd("nwg-dock-hyprland -i 26 -f -x &")
+    hl.exec_cmd("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 &")
 end)
 
 
@@ -105,8 +106,15 @@ hl.config({
         border_size = 2,
 
         col = {
-            active_border   = { colors = {"rgba(33ccffee)", "rgba(00ff99ee)"}, angle = 45 },
-            inactive_border = "rgba(595959aa)",
+            active_border = {
+                colors = {
+                    "rgba(9B1C31FF)",
+                    "rgba(F5C542FF)"
+                },
+                angle = 45,
+            },
+
+            inactive_border = "rgba(888888AA)",
         },
 
         -- Set to true to enable resizing windows by clicking and dragging on borders and gaps
@@ -246,7 +254,7 @@ hl.config({
         kb_options = "",
         kb_rules   = "",
 
-        follow_mouse = 1,
+        follow_mouse = 2,
 
         sensitivity = 0, -- -1.0 - 1.0, 0 means no modification.
 
@@ -280,7 +288,8 @@ hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("notify-send TEST"))
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
-
+-- Screenshot (Windows-like Win + Shift + S)
+hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("sh -c 'grim -g \"$(slurp)\" - | wl-copy'"))
 -- Close window
 local closeWindowBind = hl.bind(mainMod .. " + C", hl.dsp.window.close())
 
@@ -435,6 +444,24 @@ hl.window_rule({
     },
 
     no_focus = true,
+})
+
+-- hl.window_rule({
+--     name = "float-all-windows",
+--     match = {
+--         class = ".*",
+--     },
+
+--     float = true,
+-- })
+
+hl.window_rule({
+    name = "center-floating-windows",
+    match = {
+        class = ".*",
+    },
+
+    center = true,
 })
 
 -- Layer rules also return a handle.
